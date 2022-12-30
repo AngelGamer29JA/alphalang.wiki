@@ -21,3 +21,8 @@
 *	"&l" // Bold
 *	"&i" // Italics
 *	"&m" // Strikethrough
+
+### Ejemplo usando colores
+```
+sendln "&3Hello&9, &eWorld"
+```
